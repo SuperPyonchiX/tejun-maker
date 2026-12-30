@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>確認用のページ</title>
+<style>body{margin:16px;font:18px sans-serif}input,textarea,div[contenteditable]{display:block;width:90%;font:18px sans-serif;margin:2px 0 8px;border:1px solid #888;padding:4px}#first{height:70px}textarea{height:50px}#log{height:70px;font-weight:bold}</style>
+<input id="first" aria-label="件名"><label>合言葉<input type="password"></label>
+<label>本文<textarea></textarea></label><div contenteditable role="textbox" aria-multiline="true" aria-label="メモ"></div>
+<input id="chat" aria-label="チャット"><div id="log"></div>
+<script>chat.onkeydown=e=>{if(e.key=="Enter"&&!e.isComposing&&chat.value){log.textContent=("「"+chat.value+"」を送りました。").repeat(4);chat.value=""}}</script>
